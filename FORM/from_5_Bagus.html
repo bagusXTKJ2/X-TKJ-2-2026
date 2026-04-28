@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrasi</title>
+</head>
+<body>
+    <form action="contact.php" method="POST">
+        <fieldset>
+        <legend>From</legend>
+        <p>
+            <label>alamat web:</label>
+            <input type="url" name="name" placeholder="Masukan URL Web..." />
+        </p>
+        <p>
+            <label>Tanggal Lahir</label>
+            <Input type="date" name="tanggal" />
+        </p>
+        <p>
+            <label>Umur</label>
+            <input type="number" min="10" max="90" name="umur" />
+        </p>
+        <p>
+            <input type="subnit" name="subnit" value="Send" />
+            <input type="password" name="password" value="Password" />
+        </p>
+        <P>
+            <label>Jenis Kelamin:</label>
+            <label><input type="radio" name="jenis_kelamin" value="laki-laki" />laki-laki</label>
+            <label><input type="radio" name="jenis_kelamin" value="perempuan" />perempuan</label>
+        </p>
+        <p>
+            <label>Agama:</label>
+            <select name="agama">
+                <option value="islam">islam</option>
+                <option value="kristen">kristen</option>
+                <option value="hindu">hindu</option>
+                <option value="budhha">budhha</option>
+        </p>
+        </fieldset>
+    </form>
+</body>
+</html>
